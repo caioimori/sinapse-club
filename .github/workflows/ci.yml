@@ -77,7 +77,7 @@ jobs:
       # runner (was previously in secret-scan.yml). Gitleaks needs full
       # history, which is already fetched above.
       - name: Gitleaks
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
